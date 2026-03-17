@@ -18,7 +18,7 @@ A full-stack **Deep Packet Inspection Network Analyzer** that provides real-time
 |-----------|-----------|
 | **Backend** | Spring Boot |
 | **Frontend** | React |
-| **Database** | PostgreSQL |
+| **Database** | MYSQL |
 | **Packet Capture** | pcap4j |
 | **Real-time Communication** | WebSocket |
 
