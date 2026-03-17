@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080c14;
+  color: #c9d1d9;
+  font-family: 'Segoe UI', sans-serif;
+}
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #0d1117; }
+::-webkit-scrollbar-thumb { background: #00f5d4; border-radius: 2px; }
+@keyframes pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(0,245,212,0.4); }
+  50% { opacity: 0.6; box-shadow: 0 0 0 6px rgba(0,245,212,0); }
+}
