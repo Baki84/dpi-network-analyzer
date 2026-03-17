@@ -14,13 +14,13 @@ A full-stack **Deep Packet Inspection Network Analyzer** that provides real-time
 
 ## 🛠️ Tech Stack
 
-| Component   | Technology |
-|-----------  |----------- |
-| **Backend** | Spring Boot|
-| **Frontend**| React      |
-| **Database**| MYSQL      |
-|**PcktCapture| pcap4j     | 
-| **Real- Time| WebSocket |
+| Component | Technology |
+|-----------|-----------|
+| **Backend** | Spring Boot |
+| **Frontend** | React |
+| **Database** | PostgreSQL |
+| **Packet Capture** | pcap4j |
+| **Real-time Communication** | WebSocket |
 
 ## 📁 Project Structure
 
