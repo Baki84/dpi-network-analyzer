@@ -67,11 +67,25 @@ createdb dpi_analyzer
 Update the database credentials in `dpi-project/dpi-backend/src/main/resources/application.properties`:
 
 ```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/dpi_analyzer
-spring.datasource.username=your_username
-spring.datasource.password=your_password
+#spring.application.name=dpi-backend
+
+spring.datasource.url=jdbc:mysql://localhost:3306/dpi_db
+spring.datasource.username=root
+spring.datasource.password=root
+
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
 spring.jpa.hibernate.ddl-auto=update
-```
+spring.jpa.show-sql=true
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+spring.devtools.restart.enabled=false
+
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=edxdev@gmail.com
+spring.mail.password=
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true```
 
 ### 3. Backend Setup & Run
 
